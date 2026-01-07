@@ -21,9 +21,9 @@ docker compose up --build
 
 - MongoDB will run on port 27017
 - ASP.NET server will run on port 5000
-- React client will run on port 3000
+- React client will run on port 3001
 
-Open http://localhost:3000
+Open http://localhost:3001
 
 ## Quick run (locally, without Docker)
 ### Server
