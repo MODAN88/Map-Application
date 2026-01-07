@@ -1,0 +1,20 @@
+html, body, #root { height: 100%; margin: 0; }
+.app { display: flex; height: 100vh; font-family: Arial, Helvetica, sans-serif; }
+.left { flex: 1; }
+.right { width: 360px; padding: 8px; box-sizing: border-box; background: #f7f7f7; overflow: auto; }
+.panel { margin-bottom: 10px; background: #fff; padding: 8px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.map { height: 100%; }
+button { 
+  margin-right: 8px; 
+  margin-bottom: 8px; 
+  padding: 8px 16px; 
+  border-radius: 4px; 
+  border: 1px solid #ccc; 
+  background: #fff; 
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover { background: #f0f0f0; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 6px; font-size: 13px; }

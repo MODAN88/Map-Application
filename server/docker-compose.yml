@@ -1,0 +1,37 @@
+version: '3.8'
+services:
+  mongo:
+    image: mongo:6.0
+    restart: unless-stopped
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongo_data:/data/db
+
+  server:
+    build: ./server
+    depends_on:
+      - mongo
+    ports:
+      - '5000:5000'
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__MongoDb= mongodb://mongo:27017
+    networks:
+      - mapnet
+
+  client:
+    build: ./client
+    depends_on:
+      - server
+    ports:
+      - '3000:3000'
+    networks:
+      - mapnet
+
+volumes:
+  mongo_data:
+
+networks:
+  mapnet:
+    driver: bridge
